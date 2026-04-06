@@ -1,0 +1,32 @@
+{
+    "name": "vicistack/cold-calling-scripts-templates",
+    "description": "Cold Calling Scripts for Call Centers",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "cold",
+        "calling",
+        "scripts",
+        "templates"
+    ],
+    "homepage": "https://vicistack.com/blog/cold-calling-scripts-templates/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\ColdCallingScriptsTemplates\\": "src/"
+        }
+    }
+}
